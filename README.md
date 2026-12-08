@@ -4,7 +4,7 @@
 It is mostly used with Winlink and BBS programs, but any program can use it: the modem
 gives you a reliable stream of bytes to another station, over two TCP sockets.
 
-This repository is a starting point. It needs Python 3.8 or newer and nothing else.
+This repository is a starting point. It needs Python 3.10 or newer and nothing else.
 
 | File | What it does |
 |---|---|
