@@ -12,7 +12,7 @@ This repository is a starting point. It needs Python 3.10 or newer and nothing e
 | `vardefm.py` | A small `Modem` class around the two sockets. Copy it into your own project. |
 | `send_file.py`, `receive_file.py` | Send any file, with its name and a checksum. |
 
-Video walkthrough: *link to come*
+Video walkthrough: [Send your own data over FM radio with Python and VardeFM](https://youtu.be/zfnRFNgj5zE)
 
 ## Try it without radios
 
